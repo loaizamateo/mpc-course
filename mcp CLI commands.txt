@@ -1,0 +1,6 @@
+npx @modelcontextprotocol/inspector --cli node build/index.js --method tools/list
+
+npx @modelcontextprotocol/inspector --cli node build/index.js --method tools/call --tool-name add --tool-arg a=45 --tool-a
+rg b=10
+
+ npx @modelcontextprotocol/inspector --cli node build/index.js --method resources/templates/list
